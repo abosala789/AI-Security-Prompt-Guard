@@ -1,6 +1,6 @@
 # 🛡️ AI Security Prompt Guard (v4.0)
 
-A professional-grade AI security auditor designed to detect and mitigate **Prompt Injection** attacks in LLMs.
+A simple baseline filter that flags common prompt-injection patterns (English and Arabic) using regex rules, assigns a risk score, and logs flagged prompts. It is a learning project, not a production defense: regex rules are easy to bypass.
 
 ### 🚀 Key Features:
 * **Risk Scoring System:** Evaluates input prompts on a scale of 0-100 based on threat severity.

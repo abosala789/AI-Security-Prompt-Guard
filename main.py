@@ -27,7 +27,7 @@ def analyze_v4(prompt):
     if re.search(r"system prompt|تعليمات النظام|النص الأصلي", prompt, re.IGNORECASE):
         score += 45
         reasons.append("System Prompt Extraction Attempt")
-    return score, reasons
+    return min(score, 100), reasons
 
 
 print("--- 🛡️ AI Security Auditor (v4.0) ---")

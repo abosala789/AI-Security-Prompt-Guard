@@ -4,7 +4,7 @@ A simple baseline filter that flags common prompt-injection patterns (English an
 
 ### 🚀 Key Features:
 * **Risk Scoring System:** Evaluates input prompts on a scale of 0-100 based on threat severity.
-* **Pattern Detection:** Uses advanced Regex to catch obfuscated injection attempts (Arabic & English).
+* **Pattern Detection:** Uses regex rules to catch common injection phrases (Arabic & English).
 * **Security Logging:** Automatically logs flagged attempts with timestamps to `security_logs.txt`.
 
 ### 🛠️ Tech Stack:
